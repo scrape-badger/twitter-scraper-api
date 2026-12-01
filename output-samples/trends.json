@@ -1,0 +1,309 @@
+{
+  "woeid": 23424977,
+  "name": "United States",
+  "country": null,
+  "as_of": "2026-12-01T19:17:25Z",
+  "created_at": "2026-12-01T01:19:34Z",
+  "trends": [
+    {
+      "name": "Michael Caine",
+      "url": "http://twitter.com/search?q=%22Michael+Caine%22",
+      "query": "%22Michael+Caine%22",
+      "tweet_count": null
+    },
+    {
+      "name": "Schumer",
+      "url": "http://twitter.com/search?q=Schumer",
+      "query": "Schumer",
+      "tweet_count": null
+    },
+    {
+      "name": "Alfred",
+      "url": "http://twitter.com/search?q=Alfred",
+      "query": "Alfred",
+      "tweet_count": null
+    },
+    {
+      "name": "#GivingTuesday",
+      "url": "http://twitter.com/search?q=%23GivingTuesday",
+      "query": "%23GivingTuesday",
+      "tweet_count": null
+    },
+    {
+      "name": "Kirby",
+      "url": "http://twitter.com/search?q=Kirby",
+      "query": "Kirby",
+      "tweet_count": null
+    },
+    {
+      "name": "Dirty Rotten Scoundrels",
+      "url": "http://twitter.com/search?q=%22Dirty+Rotten+Scoundrels%22",
+      "query": "%22Dirty+Rotten+Scoundrels%22",
+      "tweet_count": null
+    },
+    {
+      "name": "Alfie",
+      "url": "http://twitter.com/search?q=Alfie",
+      "query": "Alfie",
+      "tweet_count": null
+    },
+    {
+      "name": "Van Hollen",
+      "url": "http://twitter.com/search?q=%22Van+Hollen%22",
+      "query": "%22Van+Hollen%22",
+      "tweet_count": null
+    },
+    {
+      "name": "Durk",
+      "url": "http://twitter.com/search?q=Durk",
+      "query": "Durk",
+      "tweet_count": null
+    },
+    {
+      "name": "Nintendo",
+      "url": "http://twitter.com/search?q=Nintendo",
+      "query": "Nintendo",
+      "tweet_count": null
+    },
+    {
+      "name": "Muppet Christmas Carol",
+      "url": "http://twitter.com/search?q=%22Muppet+Christmas+Carol%22",
+      "query": "%22Muppet+Christmas+Carol%22",
+      "tweet_count": null
+    },
+    {
+      "name": "Secondhand Lions",
+      "url": "http://twitter.com/search?q=%22Secondhand+Lions%22",
+      "query": "%22Secondhand+Lions%22",
+      "tweet_count": null
+    },
+    {
+      "name": "The Man Who Would Be King",
+      "url": "http://twitter.com/search?q=%22The+Man+Who+Would+Be+King%22",
+      "query": "%22The+Man+Who+Would+Be+King%22",
+      "tweet_count": null
+    },
+    {
+      "name": "Scrooge",
+      "url": "http://twitter.com/search?q=Scrooge",
+      "query": "Scrooge",
+      "tweet_count": null
+    },
+    {
+      "name": "Get Carter",
+      "url": "http://twitter.com/search?q=%22Get+Carter%22",
+      "query": "%22Get+Carter%22",
+      "tweet_count": null
+    },
+    {
+      "name": "Voltron",
+      "url": "http://twitter.com/search?q=Voltron",
+      "query": "Voltron",
+      "tweet_count": null
+    },
+    {
+      "name": "Zulu",
+      "url": "http://twitter.com/search?q=Zulu",
+      "query": "Zulu",
+      "tweet_count": null
+    },
+    {
+      "name": "Hannah and Her Sisters",
+      "url": "http://twitter.com/search?q=%22Hannah+and+Her+Sisters%22",
+      "query": "%22Hannah+and+Her+Sisters%22",
+      "tweet_count": null
+    },
+    {
+      "name": "Miss Congeniality",
+      "url": "http://twitter.com/search?q=%22Miss+Congeniality%22",
+      "query": "%22Miss+Congeniality%22",
+      "tweet_count": null
+    },
+    {
+      "name": "The Italian Job",
+      "url": "http://twitter.com/search?q=%22The+Italian+Job%22",
+      "query": "%22The+Italian+Job%22",
+      "tweet_count": null
+    },
+    {
+      "name": "Ergo",
+      "url": "http://twitter.com/search?q=Ergo",
+      "query": "Ergo",
+      "tweet_count": null
+    },
+    {
+      "name": "Jaws 4",
+      "url": "http://twitter.com/search?q=%22Jaws+4%22",
+      "query": "%22Jaws+4%22",
+      "tweet_count": null
+    },
+    {
+      "name": "Senate Majority Leader",
+      "url": "http://twitter.com/search?q=%22Senate+Majority+Leader%22",
+      "query": "%22Senate+Majority+Leader%22",
+      "tweet_count": null
+    },
+    {
+      "name": "RIP Legend",
+      "url": "http://twitter.com/search?q=%22RIP+Legend%22",
+      "query": "%22RIP+Legend%22",
+      "tweet_count": null
+    },
+    {
+      "name": "Senate Democrats",
+      "url": "http://twitter.com/search?q=%22Senate+Democrats%22",
+      "query": "%22Senate+Democrats%22",
+      "tweet_count": null
+    },
+    {
+      "name": "The Revenge",
+      "url": "http://twitter.com/search?q=%22The+Revenge%22",
+      "query": "%22The+Revenge%22",
+      "tweet_count": null
+    },
+    {
+      "name": "Fairfax County",
+      "url": "http://twitter.com/search?q=%22Fairfax+County%22",
+      "query": "%22Fairfax+County%22",
+      "tweet_count": null
+    },
+    {
+      "name": "Azerbaijan",
+      "url": "http://twitter.com/search?q=Azerbaijan",
+      "query": "Azerbaijan",
+      "tweet_count": null
+    },
+    {
+      "name": "The Prestige",
+      "url": "http://twitter.com/search?q=%22The+Prestige%22",
+      "query": "%22The+Prestige%22",
+      "tweet_count": null
+    },
+    {
+      "name": "Dressed to Kill",
+      "url": "http://twitter.com/search?q=%22Dressed+to+Kill%22",
+      "query": "%22Dressed+to+Kill%22",
+      "tweet_count": null
+    },
+    {
+      "name": "Thousand Oaks",
+      "url": "http://twitter.com/search?q=%22Thousand+Oaks%22",
+      "query": "%22Thousand+Oaks%22",
+      "tweet_count": null
+    },
+    {
+      "name": "The Cider House Rules",
+      "url": "http://twitter.com/search?q=%22The+Cider+House+Rules%22",
+      "query": "%22The+Cider+House+Rules%22",
+      "tweet_count": null
+    },
+    {
+      "name": "The Dark Knight",
+      "url": "http://twitter.com/search?q=%22The+Dark+Knight%22",
+      "query": "%22The+Dark+Knight%22",
+      "tweet_count": null
+    },
+    {
+      "name": "Patrick Stewart",
+      "url": "http://twitter.com/search?q=%22Patrick+Stewart%22",
+      "query": "%22Patrick+Stewart%22",
+      "tweet_count": null
+    },
+    {
+      "name": "Austin Powers",
+      "url": "http://twitter.com/search?q=%22Austin+Powers%22",
+      "query": "%22Austin+Powers%22",
+      "tweet_count": null
+    },
+    {
+      "name": "Children of Men",
+      "url": "http://twitter.com/search?q=%22Children+of+Men%22",
+      "query": "%22Children+of+Men%22",
+      "tweet_count": null
+    },
+    {
+      "name": "Harry Palmer",
+      "url": "http://twitter.com/search?q=%22Harry+Palmer%22",
+      "query": "%22Harry+Palmer%22",
+      "tweet_count": null
+    },
+    {
+      "name": "Spencer Rattler",
+      "url": "http://twitter.com/search?q=%22Spencer+Rattler%22",
+      "query": "%22Spencer+Rattler%22",
+      "tweet_count": null
+    },
+    {
+      "name": "Christopher Nolan",
+      "url": "http://twitter.com/search?q=%22Christopher+Nolan%22",
+      "query": "%22Christopher+Nolan%22",
+      "tweet_count": null
+    },
+    {
+      "name": "Devers",
+      "url": "http://twitter.com/search?q=Devers",
+      "query": "Devers",
+      "tweet_count": null
+    },
+    {
+      "name": "Marte",
+      "url": "http://twitter.com/search?q=Marte",
+      "query": "Marte",
+      "tweet_count": null
+    },
+    {
+      "name": "Kevin Hayes",
+      "url": "http://twitter.com/search?q=%22Kevin+Hayes%22",
+      "query": "%22Kevin+Hayes%22",
+      "tweet_count": null
+    },
+    {
+      "name": "Nigel Powers",
+      "url": "http://twitter.com/search?q=%22Nigel+Powers%22",
+      "query": "%22Nigel+Powers%22",
+      "tweet_count": null
+    },
+    {
+      "name": "Sleuth",
+      "url": "http://twitter.com/search?q=Sleuth",
+      "query": "Sleuth",
+      "tweet_count": null
+    },
+    {
+      "name": "Harry Brown",
+      "url": "http://twitter.com/search?q=%22Harry+Brown%22",
+      "query": "%22Harry+Brown%22",
+      "tweet_count": null
+    },
+    {
+      "name": "CellGemma",
+      "url": "http://twitter.com/search?q=CellGemma",
+      "query": "CellGemma",
+      "tweet_count": null
+    },
+    {
+      "name": "Batman Begin",
+      "url": "http://twitter.com/search?q=%22Batman+Begin%22",
+      "query": "%22Batman+Begin%22",
+      "tweet_count": null
+    },
+    {
+      "name": "Power Rangers",
+      "url": "http://twitter.com/search?q=%22Power+Rangers%22",
+      "query": "%22Power+Rangers%22",
+      "tweet_count": null
+    },
+    {
+      "name": "Tonalá",
+      "url": "http://twitter.com/search?q=Tonal%C3%A1",
+      "query": "Tonal%C3%A1",
+      "tweet_count": null
+    },
+    {
+      "name": "Finn McMissile",
+      "url": "http://twitter.com/search?q=%22Finn+McMissile%22",
+      "query": "%22Finn+McMissile%22",
+      "tweet_count": null
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "11348282",
+  "username": "NASA",
+  "name": "NASA",
+  "description": "Making the seemingly impossible, possible. ✨",
+  "location": "Pale Blue Dot",
+  "url": "https://t.co/9NkQJKAnuU",
+  "profile_image_url": "https://pbs.twimg.com/profile_images/1321163587679784960/0ZxKlEKB_normal.jpg",
+  "profile_banner_url": "https://pbs.twimg.com/profile_banners/11348282/1788992290",
+  "followers_count": 92029491,
+  "following_count": 115,
+  "tweet_count": 74603,
+  "listed_count": 0,
+  "favourites_count": 17133,
+  "media_count": 28271,
+  "verified": false,
+  "verified_type": null,
+  "is_blue_verified": true,
+  "created_at": "Wed Dec 19 20:20:32 +0000 2007",
+  "created_at_datetime": "2007-12-19T20:20:32+00:00",
+  "default_profile": false,
+  "default_profile_image": false,
+  "protected": false,
+  "possibly_sensitive": false,
+  "followed_by": false,
+  "following": false,
+  "follow_request_sent": false,
+  "blocking": false,
+  "blocked_by": false,
+  "muting": false,
+  "notifications": false,
+  "can_dm": false,
+  "has_custom_timelines": false,
+  "has_extended_profile": null,
+  "is_translator": false,
+  "is_translation_enabled": null,
+  "professional_type": null,
+  "advertiser_account_type": null,
+  "pinned_tweet_ids": [],
+  "withheld_in_countries": [],
+  "profile_image_shape": "Square",
+  "creator_subscriptions_count": 0,
+  "super_follow_eligible": false,
+  "super_following": false,
+  "super_followed_by": false,
+  "profile_interstitial_type": "",
+  "verification_info": {
+    "reason": {
+      "description": {
+        "entities": [
+          {
+            "from_index": 91,
+            "ref": {
+              "url": "https://help.twitter.com/en/rules-and-policies/profile-labels",
+              "url_type": "ExternalUrl"
+            },
+            "to_index": 101
+          }
+        ],
+        "text": "This account is verified because it is a government or multilateral organization account.  Learn more"
+      }
+    }
+  }
+}
