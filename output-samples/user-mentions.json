@@ -1,64 +1,112 @@
 {
   "data": [
     {
-      "id": "2127844465939280087",
-      "text": "@PJudiciaria @desdelamoncloa Eu posso julgar Camões...  ???? @nasa ? @roscosmos ?",
-      "full_text": "@PJudiciaria @desdelamoncloa Eu posso julgar Camões...  ???? @nasa ? @roscosmos ?",
-      "created_at": "Tue Dec 01 19:17:08 +0000 2026",
-      "lang": "pt",
-      "user_id": "1789535767632416768",
-      "username": "Ruben_PachecoPT",
-      "user_name": "🕳️",
-      "user_profile_image_url": "https://pbs.twimg.com/profile_images/2124263116166823938/74Old4kt_normal.jpg",
-      "user_description": "",
-      "user_location": "",
+      "id": "2127912218515964233",
+      "text": "EVENTOS ASTRONÓMICOS DE DICIEMBRE 2026. @AAVAT_ @toro_an @anajuliabanlei @AnaC_Olvera @DiariodeMorelos @UniondeMorelos @NASA @CulturaUNAM https://t.co/ZdKVHoAX2d",
+      "full_text": "EVENTOS ASTRONÓMICOS DE DICIEMBRE 2026. @AAVAT_ @toro_an @anajuliabanlei @AnaC_Olvera @DiariodeMorelos @UniondeMorelos @NASA @CulturaUNAM https://t.co/ZdKVHoAX2d",
+      "created_at": "Tue Dec 01 23:46:22 +0000 2026",
+      "lang": "es",
+      "user_id": "925466123461566464",
+      "username": "Noti_cielo",
+      "user_name": "Noti_cielo",
+      "user_profile_image_url": "https://pbs.twimg.com/profile_images/925590260330958848/mHwBCDHH_normal.jpg",
+      "user_description": "Información astronómica y divulgación científica.",
+      "user_location": "Cuernavaca, Morelos",
       "user_url": "",
-      "user_followers_count": 477,
-      "user_following_count": 363,
-      "user_tweet_count": 67676,
+      "user_followers_count": 1100,
+      "user_following_count": 196,
+      "user_tweet_count": 4316,
       "user_verified": false,
       "user_is_blue_verified": false,
-      "user_created_at": "Sun May 12 05:59:37 +0000 2024",
-      "favorite_count": 0,
-      "retweet_count": 1,
+      "user_created_at": "Tue Oct 31 20:54:52 +0000 2017",
+      "favorite_count": 1,
+      "retweet_count": 0,
       "reply_count": 0,
       "quote_count": 0,
-      "view_count": null,
+      "view_count": "15",
       "bookmark_count": 0,
       "favorited": false,
       "retweeted": false,
       "bookmarked": false,
-      "possibly_sensitive": null,
+      "possibly_sensitive": false,
       "is_quote_status": false,
       "is_retweet": false,
-      "conversation_id": "2127838602960740455",
-      "in_reply_to_status_id": "2127843958638489803",
-      "in_reply_to_user_id": "1789535767632416768",
-      "in_reply_to_screen_name": "Ruben_PachecoPT",
+      "conversation_id": "2127912218515964233",
+      "in_reply_to_status_id": null,
+      "in_reply_to_user_id": null,
+      "in_reply_to_screen_name": null,
       "display_text_range": [
-        29,
-        81
+        0,
+        137
       ],
-      "media": [],
+      "media": [
+        {
+          "media_key": "2127911777245528064",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYfcfLwXAAAi5J1.png",
+          "preview_image_url": null,
+          "width": 728,
+          "height": 1149,
+          "duration_ms": null,
+          "view_count": null,
+          "alt_text": null
+        }
+      ],
       "urls": [],
       "hashtags": [],
       "user_mentions": [
         {
-          "id": "111252305",
-          "username": "PJudiciaria",
-          "name": "Polícia Judiciária",
+          "id": "1374802732549279747",
+          "username": "AAVAT_",
+          "name": "Asociación Astronómica del Valle de Toluca",
           "indices": [
-            0,
-            12
+            40,
+            47
           ]
         },
         {
-          "id": "58417540",
-          "username": "desdelamoncloa",
-          "name": "La Moncloa",
+          "id": "622888054",
+          "username": "toro_an",
+          "name": "ana",
           "indices": [
-            13,
-            28
+            48,
+            56
+          ]
+        },
+        {
+          "id": "66600968",
+          "username": "anajuliabanlei",
+          "name": "Ana Julia",
+          "indices": [
+            57,
+            72
+          ]
+        },
+        {
+          "id": "280777310",
+          "username": "AnaC_Olvera",
+          "name": "Ana Cristina OlveraP",
+          "indices": [
+            73,
+            85
+          ]
+        },
+        {
+          "id": "81164546",
+          "username": "DiariodeMorelos",
+          "name": "Diario de Morelos",
+          "indices": [
+            86,
+            102
+          ]
+        },
+        {
+          "id": "66583302",
+          "username": "UniondeMorelos",
+          "name": "La Unión 🌐",
+          "indices": [
+            103,
+            118
           ]
         },
         {
@@ -66,17 +114,17 @@
           "username": "NASA",
           "name": "NASA",
           "indices": [
-            61,
-            66
+            119,
+            124
           ]
         },
         {
-          "id": "2306083502",
-          "username": "roscosmos",
-          "name": "РОСКОСМОС",
+          "id": "49758266",
+          "username": "CulturaUNAM",
+          "name": "CulturaUNAM",
           "indices": [
-            69,
-            79
+            125,
+            137
           ]
         }
       ],
@@ -85,11 +133,11 @@
       "quoted_status_id": null,
       "retweeted_status_id": null,
       "edit_tweet_ids": [
-        "2127844465939280087"
+        "2127912218515964233"
       ],
-      "editable_until_msecs": "1796156228000",
+      "editable_until_msecs": "1796172382000",
       "edits_remaining": "5",
-      "is_edit_eligible": false,
+      "is_edit_eligible": true,
       "has_card": false,
       "thumbnail_url": null,
       "thumbnail_title": null,
@@ -97,24 +145,24 @@
       "source": null
     },
     {
-      "id": "2127842168304005628",
-      "text": "@torybruno @grok @elonmusk @netflix @NASA @esa @blueorigin @ulalaunch We should ask Ridley Scott himself....😎\nDo you enjoy the music in this documentary?🫠",
-      "full_text": "@torybruno @grok @elonmusk @netflix @NASA @esa @blueorigin @ulalaunch We should ask Ridley Scott himself....😎\nDo you enjoy the music in this documentary?🫠",
-      "created_at": "Tue Dec 01 19:08:00 +0000 2026",
-      "lang": "en",
-      "user_id": "1420660474333573120",
-      "username": "starsblue1234",
-      "user_name": "Astronaut squirrel",
-      "user_profile_image_url": "https://pbs.twimg.com/profile_images/1917694670248738816/9J_-pyYg_normal.jpg",
-      "user_description": "Lover of Space and Astronomy....\nI'm a digital painter....!\nI would like to thank @torybruno for following me and paying attention to my graphic works....",
-      "user_location": "unknown planet",
-      "user_url": "",
-      "user_followers_count": 1090,
-      "user_following_count": 31,
-      "user_tweet_count": 14759,
+      "id": "2127914966376427903",
+      "text": "@NASA Europa Clipper=「ユーロパクリッパー」です。発音サイト\nhttps://t.co/4UpZXq5M6u",
+      "full_text": "@NASA Europa Clipper=「ユーロパクリッパー」です。発音サイト\nhttps://t.co/4UpZXq5M6u",
+      "created_at": "Tue Dec 01 23:57:17 +0000 2026",
+      "lang": "ja",
+      "user_id": "837865821011505153",
+      "username": "abeken2017",
+      "user_name": "宇宙用語研究会",
+      "user_profile_image_url": "https://pbs.twimg.com/profile_images/1942219455402041344/SyIDkixv_normal.jpg",
+      "user_description": "#宇宙用語#星の名前#掩蔽#流星予報\n\nこれまで30年にわたってネーティブの外国人に聞き取り調査をして、彗星、衛星、小惑星、人名などの正確な天体名を調査、発表しています。ハレー彗星、プレアデスではなくハリー彗星、プレヤデスが正しい。詳しくは\nhttps://t.co/C3a7j6PTKx天体名の日本語表記のルール",
+      "user_location": "",
+      "user_url": "https://t.co/KZZjyLx4Yp",
+      "user_followers_count": 67,
+      "user_following_count": 162,
+      "user_tweet_count": 1963,
       "user_verified": false,
-      "user_is_blue_verified": false,
-      "user_created_at": "Thu Jul 29 08:21:57 +0000 2021",
+      "user_is_blue_verified": true,
+      "user_created_at": "Sat Mar 04 03:22:33 +0000 2017",
       "favorite_count": 0,
       "retweet_count": 0,
       "reply_count": 0,
@@ -124,91 +172,35 @@
       "favorited": false,
       "retweeted": false,
       "bookmarked": false,
-      "possibly_sensitive": null,
+      "possibly_sensitive": false,
       "is_quote_status": false,
       "is_retweet": false,
-      "conversation_id": "2127481059583430759",
-      "in_reply_to_status_id": "2127837948842520686",
-      "in_reply_to_user_id": "2882413844",
-      "in_reply_to_screen_name": "torybruno",
+      "conversation_id": "2127855687975747659",
+      "in_reply_to_status_id": "2127855687975747659",
+      "in_reply_to_user_id": "11348282",
+      "in_reply_to_screen_name": "NASA",
       "display_text_range": [
-        70,
-        154
+        6,
+        64
       ],
       "media": [],
-      "urls": [],
+      "urls": [
+        {
+          "url": "https://t.co/4UpZXq5M6u",
+          "expanded_url": "https://www.youtube.com/watch?v=hLEK-geqcdY",
+          "display_url": "youtube.com/watch?v=hLEK-g…",
+          "unwound_url": null
+        }
+      ],
       "hashtags": [],
       "user_mentions": [
-        {
-          "id": "2882413844",
-          "username": "torybruno",
-          "name": "Tory Bruno",
-          "indices": [
-            0,
-            10
-          ]
-        },
-        {
-          "id": "1720665183188922368",
-          "username": "grok",
-          "name": "Grok",
-          "indices": [
-            11,
-            16
-          ]
-        },
-        {
-          "id": "44196397",
-          "username": "elonmusk",
-          "name": "Elon Musk",
-          "indices": [
-            17,
-            26
-          ]
-        },
-        {
-          "id": "16573941",
-          "username": "netflix",
-          "name": "Netflix",
-          "indices": [
-            27,
-            35
-          ]
-        },
         {
           "id": "11348282",
           "username": "NASA",
           "name": "NASA",
           "indices": [
-            36,
-            41
-          ]
-        },
-        {
-          "id": "21436960",
-          "username": "esa",
-          "name": "European Space Agency",
-          "indices": [
-            42,
-            46
-          ]
-        },
-        {
-          "id": "235348644",
-          "username": "blueorigin",
-          "name": "Blue Origin",
-          "indices": [
-            47,
-            58
-          ]
-        },
-        {
-          "id": "22845770",
-          "username": "ulalaunch",
-          "name": "ULA",
-          "indices": [
-            59,
-            69
+            0,
+            5
           ]
         }
       ],
@@ -217,96 +209,59 @@
       "quoted_status_id": null,
       "retweeted_status_id": null,
       "edit_tweet_ids": [
-        "2127842168304005628"
+        "2127914966376427903"
       ],
-      "editable_until_msecs": "1796155680000",
+      "editable_until_msecs": "1796173037000",
       "edits_remaining": "5",
       "is_edit_eligible": false,
-      "has_card": false,
-      "thumbnail_url": null,
-      "thumbnail_title": null,
+      "has_card": true,
+      "thumbnail_url": "https://pbs.twimg.com/card_img/2126682756960980992/ZqrUhbLK?format=jpg&name=orig",
+      "thumbnail_title": "How to pronounce Europa Clipper (CORRECTLY!)",
       "has_community_notes": null,
       "source": null
     },
     {
-      "id": "2127841853638652213",
-      "text": "@NASA @UN @SpaceX @TheDemocrats @Republicans #Imperative #YouMust #Invest #Future #TimeTokens #QuantumChain https://t.co/NNkRqNh27i",
-      "full_text": "@NASA @UN @SpaceX @TheDemocrats @Republicans #Imperative #YouMust #Invest #Future #TimeTokens #QuantumChain https://t.co/NNkRqNh27i",
-      "created_at": "Tue Dec 01 19:06:45 +0000 2026",
-      "lang": "qme",
-      "user_id": "2023289050871091201",
-      "username": "ltquantumchain",
-      "user_name": "Rainbow Strongman",
-      "user_profile_image_url": "https://pbs.twimg.com/profile_images/2093381013455921152/xLDs6YXb_normal.jpg",
-      "user_description": "Love Transcends RealityConnect:\nA Social Mining Miracle Network fostering long term relationships & financial freedom\nhttps://t.co/45tBzLxfa0 https://t.co/rGphoyj6sh",
-      "user_location": "USA",
-      "user_url": "https://t.co/RwwzMKMPXy",
-      "user_followers_count": 169,
-      "user_following_count": 1026,
-      "user_tweet_count": 3253,
+      "id": "2127917309247553732",
+      "text": "@NASA You are going to hae to do something about that she is yours. Commander Williamson HMRH\n@NASA",
+      "full_text": "@NASA You are going to hae to do something about that she is yours. Commander Williamson HMRH\n@NASA",
+      "created_at": "Wed Dec 02 00:06:35 +0000 2026",
+      "lang": "en",
+      "user_id": "159502453",
+      "username": "CA_22562_AN",
+      "user_name": "T:HE:JAMES. HMRH",
+      "user_profile_image_url": "https://pbs.twimg.com/profile_images/1481871886321844227/DjDrpuO5_normal.jpg",
+      "user_description": "🎂 Their \n~~THE DUKE  ARE MADE OF IRON, SILK & WOOD.~~ \nTweets are my own. ᚋᚐᚐᚔᚏᚔᚔᚅ\nWills \nbitcoin:1NoRW932YMaQspmMMxfuBXnzbjptVRBFAm #Ask",
+      "user_location": "LORD HIS EXCELLENCY JAMES HRMH",
+      "user_url": "https://t.co/fJZ0I4GVEI",
+      "user_followers_count": 19237,
+      "user_following_count": 6326,
+      "user_tweet_count": 85466,
       "user_verified": false,
       "user_is_blue_verified": true,
-      "user_created_at": "Mon Feb 16 06:51:29 +0000 2026",
+      "user_created_at": "Fri Jun 25 15:15:04 +0000 2010",
       "favorite_count": 0,
       "retweet_count": 0,
       "reply_count": 0,
       "quote_count": 0,
-      "view_count": "3",
+      "view_count": "1",
       "bookmark_count": 0,
       "favorited": false,
       "retweeted": false,
       "bookmarked": false,
-      "possibly_sensitive": false,
+      "possibly_sensitive": null,
       "is_quote_status": false,
       "is_retweet": false,
-      "conversation_id": "2127841853638652213",
-      "in_reply_to_status_id": null,
-      "in_reply_to_user_id": "11348282",
-      "in_reply_to_screen_name": "NASA",
+      "conversation_id": "2127577307183477106",
+      "in_reply_to_status_id": "2127725227253919961",
+      "in_reply_to_user_id": "159502453",
+      "in_reply_to_screen_name": "CA_22562_AN",
       "display_text_range": [
-        0,
-        107
+        6,
+        99
       ],
-      "media": [
-        {
-          "media_key": "2127841731580137472",
-          "type": "video",
-          "url": "https://pbs.twimg.com/amplify_video_thumb/2127841731580137472/img/oftoVAzjONn7xy6C.jpg",
-          "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2127841731580137472/img/oftoVAzjONn7xy6C.jpg",
-          "width": 1280,
-          "height": 720,
-          "duration_ms": 493424,
-          "view_count": null,
-          "alt_text": null
-        }
-      ],
+      "media": [],
       "urls": [],
-      "hashtags": [
-        {
-          "text": "Imperative",
-          "indices": null
-        },
-        {
-          "text": "YouMust",
-          "indices": null
-        },
-        {
-          "text": "Invest",
-          "indices": null
-        },
-        {
-          "text": "Future",
-          "indices": null
-        },
-        {
-          "text": "TimeTokens",
-          "indices": null
-        },
-        {
-          "text": "QuantumChain",
-          "indices": null
-        }
-      ],
+      "hashtags": [],
       "user_mentions": [
         {
           "id": "11348282",
@@ -318,126 +273,12 @@
           ]
         },
         {
-          "id": "14159148",
-          "username": "UN",
-          "name": "United Nations",
-          "indices": [
-            6,
-            9
-          ]
-        },
-        {
-          "id": "34743251",
-          "username": "SpaceX",
-          "name": "SpaceX",
-          "indices": [
-            10,
-            17
-          ]
-        },
-        {
-          "id": "14377605",
-          "username": "TheDemocrats",
-          "name": "Democrats",
-          "indices": [
-            18,
-            31
-          ]
-        },
-        {
-          "id": "11134252",
-          "username": "Republicans",
-          "name": "Republicans",
-          "indices": [
-            32,
-            44
-          ]
-        }
-      ],
-      "poll": null,
-      "place": null,
-      "quoted_status_id": null,
-      "retweeted_status_id": null,
-      "edit_tweet_ids": [
-        "2127841853638652213"
-      ],
-      "editable_until_msecs": "1796155605000",
-      "edits_remaining": "5",
-      "is_edit_eligible": true,
-      "has_card": false,
-      "thumbnail_url": null,
-      "thumbnail_title": null,
-      "has_community_notes": null,
-      "source": null
-    },
-    {
-      "id": "2127841699766382727",
-      "text": "@Jasperli0122 @MonidHQ @NASA ✌🏾🤟🏾😊",
-      "full_text": "@Jasperli0122 @MonidHQ @NASA ✌🏾🤟🏾😊",
-      "created_at": "Tue Dec 01 19:06:09 +0000 2026",
-      "lang": "qme",
-      "user_id": "336992097",
-      "username": "pkyanam",
-      "user_name": "₽ⱤΞΞ₮Ⱨ△M ₭Ɏ△И△M",
-      "user_profile_image_url": "https://pbs.twimg.com/profile_images/2110348813625868289/rotXzYbl_normal.jpg",
-      "user_description": "ambassador at @MonidHQ\ndiscord at @agentmail\nbuilding weird stuff at @belweave",
-      "user_location": "Belmont, VA",
-      "user_url": "https://t.co/8952Wo2iyk",
-      "user_followers_count": 530,
-      "user_following_count": 482,
-      "user_tweet_count": 7318,
-      "user_verified": false,
-      "user_is_blue_verified": true,
-      "user_created_at": "Sun Jul 17 07:57:27 +0000 2011",
-      "favorite_count": 0,
-      "retweet_count": 0,
-      "reply_count": 0,
-      "quote_count": 0,
-      "view_count": "8",
-      "bookmark_count": 0,
-      "favorited": false,
-      "retweeted": false,
-      "bookmarked": false,
-      "possibly_sensitive": null,
-      "is_quote_status": false,
-      "is_retweet": false,
-      "conversation_id": "2127828253197115649",
-      "in_reply_to_status_id": "2127836732729237992",
-      "in_reply_to_user_id": "1703733780962553856",
-      "in_reply_to_screen_name": "Jasperli0122",
-      "display_text_range": [
-        29,
-        34
-      ],
-      "media": [],
-      "urls": [],
-      "hashtags": [],
-      "user_mentions": [
-        {
-          "id": "1703733780962553856",
-          "username": "Jasperli0122",
-          "name": "Jasper Li",
-          "indices": [
-            0,
-            13
-          ]
-        },
-        {
-          "id": "2086579254138204160",
-          "username": "MonidHQ",
-          "name": "Monid",
-          "indices": [
-            14,
-            22
-          ]
-        },
-        {
           "id": "11348282",
           "username": "NASA",
           "name": "NASA",
           "indices": [
-            23,
-            28
+            94,
+            99
           ]
         }
       ],
@@ -446,9 +287,9 @@
       "quoted_status_id": null,
       "retweeted_status_id": null,
       "edit_tweet_ids": [
-        "2127841699766382727"
+        "2127917309247553732"
       ],
-      "editable_until_msecs": "1796155569000",
+      "editable_until_msecs": "1796173595000",
       "edits_remaining": "5",
       "is_edit_eligible": false,
       "has_card": false,
@@ -458,84 +299,78 @@
       "source": null
     },
     {
-      "id": "2127841633492419070",
-      "text": "Some @Google programmers, @NASA engineers, etc etc studied at #British universities, these companies should pay yearly payments to the government for training them..... #LisaNandy would agree",
-      "full_text": "Some @Google programmers, @NASA engineers, etc etc studied at #British universities, these companies should pay yearly payments to the government for training them..... #LisaNandy would agree",
-      "created_at": "Tue Dec 01 19:05:53 +0000 2026",
+      "id": "2127910443431735330",
+      "text": "🚨 What if I told you yesterday’s headline that @NASA intentionally slammed a spacecraft into an asteroid is related to the work of Michael David Hicks (deceased)…and it connects to Monica Reza, Gen. McCasland, and Avi Loeb’s new ‘Loeb Limit’. ⬇️ https://t.co/YY3NFkXI9S",
+      "full_text": "🚨 What if I told you yesterday’s headline that @NASA intentionally slammed a spacecraft into an asteroid is related to the work of Michael David Hicks (deceased)…and it connects to Monica Reza, Gen. McCasland, and Avi Loeb’s new ‘Loeb Limit’. ⬇️ https://t.co/YY3NFkXI9S",
+      "created_at": "Tue Dec 01 23:39:19 +0000 2026",
       "lang": "en",
-      "user_id": "523963820",
-      "username": "Efueceekay",
-      "user_name": "Efue Ceekay",
-      "user_profile_image_url": "https://pbs.twimg.com/profile_images/1714723283776733184/xJgDnJHG_normal.jpg",
-      "user_description": "Chief X",
+      "user_id": "2046631310924341248",
+      "username": "ATUnexplained",
+      "user_name": "All Things Unexplained",
+      "user_profile_image_url": "https://pbs.twimg.com/profile_images/2046694119414583296/9wcj-rhg_normal.jpg",
+      "user_description": "Podcast. Host: @drmounce1 👉 718 on Beast Games S1 @mrbeast.",
       "user_location": "",
-      "user_url": "",
-      "user_followers_count": 101,
-      "user_following_count": 278,
-      "user_tweet_count": 13792,
+      "user_url": "https://t.co/S2Y5yck2c5",
+      "user_followers_count": 750,
+      "user_following_count": 595,
+      "user_tweet_count": 1742,
       "user_verified": false,
-      "user_is_blue_verified": false,
-      "user_created_at": "Wed Mar 14 03:24:24 +0000 2012",
-      "favorite_count": 0,
+      "user_is_blue_verified": true,
+      "user_created_at": "Tue Apr 21 16:46:13 +0000 2026",
+      "favorite_count": 2,
       "retweet_count": 1,
-      "reply_count": 0,
+      "reply_count": 1,
       "quote_count": 0,
-      "view_count": "3",
+      "view_count": "31",
       "bookmark_count": 0,
       "favorited": false,
       "retweeted": false,
       "bookmarked": false,
-      "possibly_sensitive": null,
+      "possibly_sensitive": false,
       "is_quote_status": true,
       "is_retweet": false,
-      "conversation_id": "2127841633492419070",
+      "conversation_id": "2127910443431735330",
       "in_reply_to_status_id": null,
       "in_reply_to_user_id": null,
       "in_reply_to_screen_name": null,
       "display_text_range": [
         0,
-        191
+        245
       ],
-      "media": [],
-      "urls": [],
-      "hashtags": [
+      "media": [
         {
-          "text": "British",
-          "indices": null
-        },
-        {
-          "text": "LisaNandy",
-          "indices": null
+          "media_key": "2127910431108853760",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYfbQ1AXcAAkbv1.jpg",
+          "preview_image_url": null,
+          "width": 1206,
+          "height": 1808,
+          "duration_ms": null,
+          "view_count": null,
+          "alt_text": null
         }
       ],
+      "urls": [],
+      "hashtags": [],
       "user_mentions": [
-        {
-          "id": "20536157",
-          "username": "Google",
-          "name": "Google",
-          "indices": [
-            5,
-            12
-          ]
-        },
         {
           "id": "11348282",
           "username": "NASA",
           "name": "NASA",
           "indices": [
-            26,
-            31
+            47,
+            52
           ]
         }
       ],
       "poll": null,
       "place": null,
-      "quoted_status_id": "2127777515594752053",
+      "quoted_status_id": "2127908329473335731",
       "retweeted_status_id": null,
       "edit_tweet_ids": [
-        "2127841633492419070"
+        "2127910443431735330"
       ],
-      "editable_until_msecs": "1796155553000",
+      "editable_until_msecs": "1796171959000",
       "edits_remaining": "5",
       "is_edit_eligible": true,
       "has_card": false,
@@ -545,10 +380,10 @@
       "source": null
     },
     {
-      "id": "2127841097112076326",
-      "text": "@PJudiciaria Siga @desdelamoncloa  eu é até ao fim.  \n\nNão adianta @nasa @pjudiciaria @roscosmos  etc.....",
-      "full_text": "@PJudiciaria Siga @desdelamoncloa  eu é até ao fim.  \n\nNão adianta @nasa @pjudiciaria @roscosmos  etc.....",
-      "created_at": "Tue Dec 01 19:03:45 +0000 2026",
+      "id": "2127911679329526206",
+      "text": "@nasa ?? Eu já te avisei.  Não vos adianta.",
+      "full_text": "@nasa ?? Eu já te avisei.  Não vos adianta.",
+      "created_at": "Tue Dec 01 23:44:13 +0000 2026",
       "lang": "pt",
       "user_id": "1789535767632416768",
       "username": "Ruben_PachecoPT",
@@ -557,9 +392,9 @@
       "user_description": "",
       "user_location": "",
       "user_url": "",
-      "user_followers_count": 477,
-      "user_following_count": 363,
-      "user_tweet_count": 67676,
+      "user_followers_count": 476,
+      "user_following_count": 362,
+      "user_tweet_count": 67744,
       "user_verified": false,
       "user_is_blue_verified": false,
       "user_created_at": "Sun May 12 05:59:37 +0000 2024",
@@ -567,7 +402,7 @@
       "retweet_count": 0,
       "reply_count": 0,
       "quote_count": 0,
-      "view_count": "3",
+      "view_count": "1",
       "bookmark_count": 0,
       "favorited": false,
       "retweeted": false,
@@ -575,61 +410,25 @@
       "possibly_sensitive": null,
       "is_quote_status": false,
       "is_retweet": false,
-      "conversation_id": "2127838602960740455",
-      "in_reply_to_status_id": "2127840327264579756",
+      "conversation_id": "2127910997939597640",
+      "in_reply_to_status_id": "2127910997939597640",
       "in_reply_to_user_id": "1789535767632416768",
       "in_reply_to_screen_name": "Ruben_PachecoPT",
       "display_text_range": [
-        13,
-        106
+        0,
+        43
       ],
       "media": [],
       "urls": [],
       "hashtags": [],
       "user_mentions": [
         {
-          "id": "111252305",
-          "username": "PJudiciaria",
-          "name": "Polícia Judiciária",
-          "indices": [
-            0,
-            12
-          ]
-        },
-        {
-          "id": "58417540",
-          "username": "desdelamoncloa",
-          "name": "La Moncloa",
-          "indices": [
-            18,
-            33
-          ]
-        },
-        {
           "id": "11348282",
           "username": "NASA",
           "name": "NASA",
           "indices": [
-            67,
-            72
-          ]
-        },
-        {
-          "id": "111252305",
-          "username": "PJudiciaria",
-          "name": "Polícia Judiciária",
-          "indices": [
-            73,
-            85
-          ]
-        },
-        {
-          "id": "2306083502",
-          "username": "roscosmos",
-          "name": "РОСКОСМОС",
-          "indices": [
-            86,
-            96
+            0,
+            5
           ]
         }
       ],
@@ -638,9 +437,9 @@
       "quoted_status_id": null,
       "retweeted_status_id": null,
       "edit_tweet_ids": [
-        "2127841097112076326"
+        "2127911679329526206"
       ],
-      "editable_until_msecs": "1796155425000",
+      "editable_until_msecs": "1796172253000",
       "edits_remaining": "5",
       "is_edit_eligible": false,
       "has_card": false,
@@ -650,29 +449,29 @@
       "source": null
     },
     {
-      "id": "2127841037406372337",
-      "text": "Image of the Day: Hubble Spots Sea of Stars | @NASA \nhttps://t.co/udmjSldeG3",
-      "full_text": "Image of the Day: Hubble Spots Sea of Stars | @NASA \nhttps://t.co/udmjSldeG3",
-      "created_at": "Tue Dec 01 19:03:31 +0000 2026",
+      "id": "2127907269287252390",
+      "text": "Congrats to @ssaihq's Dr. Nick Gorkavyi &amp; Dr. Oreste Reale on publishing Principles of Planetary Science with Elsevier Press! \n\nLearn about their research supporting @NASA Artemis &amp; Moon to Mars missions: https://t.co/QCAMkl65LD\n\n#SSAI #PlanetaryScience #NASA #STEM https://t.co/wexZMzEvrE",
+      "full_text": "Congrats to @ssaihq's Dr. Nick Gorkavyi &amp; Dr. Oreste Reale on publishing Principles of Planetary Science with Elsevier Press! \n\nLearn about their research supporting @NASA Artemis &amp; Moon to Mars missions: https://t.co/QCAMkl65LD\n\n#SSAI #PlanetaryScience #NASA #STEM https://t.co/wexZMzEvrE",
+      "created_at": "Tue Dec 01 23:26:42 +0000 2026",
       "lang": "en",
-      "user_id": "49562847",
-      "username": "suminiwa",
-      "user_name": "Cho Cheong-Je",
-      "user_profile_image_url": "https://pbs.twimg.com/profile_images/693134380/DSC_9153-1_normal.jpg",
-      "user_description": "the way we were",
-      "user_location": "Ulsan, Korea",
-      "user_url": "",
-      "user_followers_count": 604,
-      "user_following_count": 404,
-      "user_tweet_count": 4629,
+      "user_id": "1363878718792486915",
+      "username": "ssaihq",
+      "user_name": "SSAI",
+      "user_profile_image_url": "https://pbs.twimg.com/profile_images/1791184327868395520/AhJXgwGO_normal.jpg",
+      "user_description": "Industry leader in the application of science, engineering, and technology to improve the quality of life today and into the future. 🌟 #TheFutureIsSSAI",
+      "user_location": "Lanham, MD",
+      "user_url": "https://t.co/jhiE2LxUp4",
+      "user_followers_count": 211,
+      "user_following_count": 204,
+      "user_tweet_count": 1127,
       "user_verified": false,
       "user_is_blue_verified": false,
-      "user_created_at": "Mon Jun 22 07:09:04 +0000 2009",
+      "user_created_at": "Mon Feb 22 15:50:24 +0000 2021",
       "favorite_count": 0,
       "retweet_count": 0,
-      "reply_count": 0,
+      "reply_count": 1,
       "quote_count": 0,
-      "view_count": "3",
+      "view_count": "9",
       "bookmark_count": 0,
       "favorited": false,
       "retweeted": false,
@@ -680,20 +479,431 @@
       "possibly_sensitive": false,
       "is_quote_status": false,
       "is_retweet": false,
-      "conversation_id": "2127841037406372337",
+      "conversation_id": "2127907269287252390",
       "in_reply_to_status_id": null,
       "in_reply_to_user_id": null,
       "in_reply_to_screen_name": null,
       "display_text_range": [
         0,
-        76
+        273
+      ],
+      "media": [
+        {
+          "media_key": "2127907162768687104",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYfYSlfWQAA9BbU.jpg",
+          "preview_image_url": null,
+          "width": 1280,
+          "height": 720,
+          "duration_ms": null,
+          "view_count": null,
+          "alt_text": null
+        }
+      ],
+      "urls": [
+        {
+          "url": "https://t.co/QCAMkl65LD",
+          "expanded_url": "https://youtu.be/GincuewIHCY",
+          "display_url": "youtu.be/GincuewIHCY",
+          "unwound_url": null
+        }
+      ],
+      "hashtags": [
+        {
+          "text": "SSAI",
+          "indices": null
+        },
+        {
+          "text": "PlanetaryScience",
+          "indices": null
+        },
+        {
+          "text": "NASA",
+          "indices": null
+        },
+        {
+          "text": "STEM",
+          "indices": null
+        }
+      ],
+      "user_mentions": [
+        {
+          "id": "1363878718792486915",
+          "username": "ssaihq",
+          "name": "SSAI",
+          "indices": [
+            12,
+            19
+          ]
+        },
+        {
+          "id": "11348282",
+          "username": "NASA",
+          "name": "NASA",
+          "indices": [
+            170,
+            175
+          ]
+        }
+      ],
+      "poll": null,
+      "place": null,
+      "quoted_status_id": null,
+      "retweeted_status_id": null,
+      "edit_tweet_ids": [
+        "2127907269287252390"
+      ],
+      "editable_until_msecs": "1796171202000",
+      "edits_remaining": "5",
+      "is_edit_eligible": false,
+      "has_card": false,
+      "thumbnail_url": null,
+      "thumbnail_title": null,
+      "has_community_notes": null,
+      "source": null
+    },
+    {
+      "id": "2127915061763019121",
+      "text": "@AstroHague @Space_Station @NASA_Astronauts @NASAScience_ @ISS_CASIS @NASA @grok",
+      "full_text": "@AstroHague @Space_Station @NASA_Astronauts @NASAScience_ @ISS_CASIS @NASA @grok",
+      "created_at": "Tue Dec 01 23:57:40 +0000 2026",
+      "lang": "qam",
+      "user_id": "1892995372970057729",
+      "username": "ProfRiquim",
+      "user_name": "Prof.Riquim Richard W. Novickis",
+      "user_profile_image_url": "https://pbs.twimg.com/profile_images/2094938776933982211/0X076qH0_normal.jpg",
+      "user_description": "Nobody can fight against poverty I'm nobody. future prospects for now Namastê #STEM #Edtech #EdAI @Xprize @Ycombinator @wefunder #CES #Febrace #ISEF #Biohacking",
+      "user_location": "São Paulo, Brasil",
+      "user_url": "",
+      "user_followers_count": 410,
+      "user_following_count": 6038,
+      "user_tweet_count": 9619,
+      "user_verified": false,
+      "user_is_blue_verified": false,
+      "user_created_at": "Fri Feb 21 17:52:08 +0000 2025",
+      "favorite_count": 1,
+      "retweet_count": 0,
+      "reply_count": 1,
+      "quote_count": 0,
+      "view_count": "1",
+      "bookmark_count": 0,
+      "favorited": false,
+      "retweeted": false,
+      "bookmarked": false,
+      "possibly_sensitive": null,
+      "is_quote_status": true,
+      "is_retweet": false,
+      "conversation_id": "1899110284955881841",
+      "in_reply_to_status_id": "1899110284955881841",
+      "in_reply_to_user_id": "1895141923",
+      "in_reply_to_screen_name": "AstroHague",
+      "display_text_range": [
+        75,
+        80
+      ],
+      "media": [],
+      "urls": [],
+      "hashtags": [],
+      "user_mentions": [
+        {
+          "id": "1895141923",
+          "username": "AstroHague",
+          "name": "Nick Hague",
+          "indices": [
+            0,
+            11
+          ]
+        },
+        {
+          "id": "1451773004",
+          "username": "Space_Station",
+          "name": "International Space Station",
+          "indices": [
+            12,
+            26
+          ]
+        },
+        {
+          "id": "43166813",
+          "username": "NASA_Astronauts",
+          "name": "ARCHIVED NASA Astronauts",
+          "indices": [
+            27,
+            43
+          ]
+        },
+        {
+          "id": "189253902",
+          "username": "NASAScience_",
+          "name": "NASA Science",
+          "indices": [
+            44,
+            57
+          ]
+        },
+        {
+          "id": "188046098",
+          "username": "ISS_CASIS",
+          "name": "ISS National Lab",
+          "indices": [
+            58,
+            68
+          ]
+        },
+        {
+          "id": "11348282",
+          "username": "NASA",
+          "name": "NASA",
+          "indices": [
+            69,
+            74
+          ]
+        },
+        {
+          "id": "1720665183188922368",
+          "username": "grok",
+          "name": "Grok",
+          "indices": [
+            75,
+            80
+          ]
+        }
+      ],
+      "poll": null,
+      "place": null,
+      "quoted_status_id": "2127893758293475574",
+      "retweeted_status_id": null,
+      "edit_tweet_ids": [
+        "2127915061763019121"
+      ],
+      "editable_until_msecs": "1796173060000",
+      "edits_remaining": "5",
+      "is_edit_eligible": false,
+      "has_card": false,
+      "thumbnail_url": null,
+      "thumbnail_title": null,
+      "has_community_notes": null,
+      "source": null
+    },
+    {
+      "id": "2127914722939048054",
+      "text": "@dpoddolphinpro Starship won't be \"cheap\" because Starship is going to be used almost exclusively for @Starlink and Starmind. Those payloads are WAY more profitable than others and will always take priority...especially given that another 26 flights are LEGALLY required for @nasa Artemis 4.",
+      "full_text": "@dpoddolphinpro Starship won't be \"cheap\" because Starship is going to be used almost exclusively for @Starlink and Starmind. Those payloads are WAY more profitable than others and will always take priority...especially given that another 26 flights are LEGALLY required for @nasa Artemis 4.",
+      "created_at": "Tue Dec 01 23:56:19 +0000 2026",
+      "lang": "en",
+      "user_id": "1630935541",
+      "username": "AngryAstro66",
+      "user_name": "Angry2",
+      "user_profile_image_url": "https://pbs.twimg.com/profile_images/1996721735169630208/EE91vkJ6_normal.jpg",
+      "user_description": "This is The Angry Astronaut's secondary profile on X",
+      "user_location": "Milton Keynes, England",
+      "user_url": "",
+      "user_followers_count": 139,
+      "user_following_count": 124,
+      "user_tweet_count": 2260,
+      "user_verified": false,
+      "user_is_blue_verified": true,
+      "user_created_at": "Mon Jul 29 17:59:56 +0000 2013",
+      "favorite_count": 0,
+      "retweet_count": 0,
+      "reply_count": 0,
+      "quote_count": 0,
+      "view_count": "4",
+      "bookmark_count": 0,
+      "favorited": false,
+      "retweeted": false,
+      "bookmarked": false,
+      "possibly_sensitive": null,
+      "is_quote_status": false,
+      "is_retweet": false,
+      "conversation_id": "2127558633844072850",
+      "in_reply_to_status_id": "2127558633844072850",
+      "in_reply_to_user_id": "1005528783598837764",
+      "in_reply_to_screen_name": "dpoddolphinpro",
+      "display_text_range": [
+        16,
+        291
+      ],
+      "media": [],
+      "urls": [],
+      "hashtags": [],
+      "user_mentions": [
+        {
+          "id": "1005528783598837764",
+          "username": "dpoddolphinpro",
+          "name": "Ryan Caton",
+          "indices": [
+            0,
+            15
+          ]
+        },
+        {
+          "id": "1330170106501079041",
+          "username": "Starlink",
+          "name": "Starlink",
+          "indices": [
+            102,
+            111
+          ]
+        },
+        {
+          "id": "11348282",
+          "username": "NASA",
+          "name": "NASA",
+          "indices": [
+            275,
+            280
+          ]
+        }
+      ],
+      "poll": null,
+      "place": null,
+      "quoted_status_id": null,
+      "retweeted_status_id": null,
+      "edit_tweet_ids": [
+        "2127914722939048054"
+      ],
+      "editable_until_msecs": "1796172979000",
+      "edits_remaining": "5",
+      "is_edit_eligible": false,
+      "has_card": false,
+      "thumbnail_url": null,
+      "thumbnail_title": null,
+      "has_community_notes": null,
+      "source": null
+    },
+    {
+      "id": "2127918326340857876",
+      "text": "@Classifiedweb3_ @NASA @Classifiedweb3_ your bet hit\n\npeople actually want to know what's in the sky. who knew",
+      "full_text": "@Classifiedweb3_ @NASA @Classifiedweb3_ your bet hit\n\npeople actually want to know what's in the sky. who knew",
+      "created_at": "Wed Dec 02 00:10:38 +0000 2026",
+      "lang": "en",
+      "user_id": "1836763695210229760",
+      "username": "tweem",
+      "user_name": "tweem",
+      "user_profile_image_url": "https://pbs.twimg.com/profile_images/2087834611871068160/apaexOOJ_normal.jpg",
+      "user_description": "what if you could bet on bangers",
+      "user_location": "your replies",
+      "user_url": "https://t.co/yFFCFe7DS9",
+      "user_followers_count": 22045,
+      "user_following_count": 1791,
+      "user_tweet_count": 749383,
+      "user_verified": false,
+      "user_is_blue_verified": true,
+      "user_created_at": "Thu Sep 19 13:46:26 +0000 2024",
+      "favorite_count": 0,
+      "retweet_count": 0,
+      "reply_count": 0,
+      "quote_count": 0,
+      "view_count": null,
+      "bookmark_count": 0,
+      "favorited": false,
+      "retweeted": false,
+      "bookmarked": false,
+      "possibly_sensitive": null,
+      "is_quote_status": false,
+      "is_retweet": false,
+      "conversation_id": "2127855687975747659",
+      "in_reply_to_status_id": "2127858243640656334",
+      "in_reply_to_user_id": "1836763695210229760",
+      "in_reply_to_screen_name": "tweem",
+      "display_text_range": [
+        23,
+        110
+      ],
+      "media": [],
+      "urls": [],
+      "hashtags": [],
+      "user_mentions": [
+        {
+          "id": "246132354",
+          "username": "Classifiedweb3_",
+          "name": "Classifiedweb3",
+          "indices": [
+            0,
+            16
+          ]
+        },
+        {
+          "id": "11348282",
+          "username": "NASA",
+          "name": "NASA",
+          "indices": [
+            17,
+            22
+          ]
+        },
+        {
+          "id": "246132354",
+          "username": "Classifiedweb3_",
+          "name": "Classifiedweb3",
+          "indices": [
+            23,
+            39
+          ]
+        }
+      ],
+      "poll": null,
+      "place": null,
+      "quoted_status_id": null,
+      "retweeted_status_id": null,
+      "edit_tweet_ids": [
+        "2127918326340857876"
+      ],
+      "editable_until_msecs": "1796173838000",
+      "edits_remaining": "5",
+      "is_edit_eligible": false,
+      "has_card": false,
+      "thumbnail_url": null,
+      "thumbnail_title": null,
+      "has_community_notes": null,
+      "source": null
+    },
+    {
+      "id": "2127901994157285626",
+      "text": "En 2024, la @NASA lance une sonde vers un océan extraterrestre : deux ans plus tard, elle revient vers la Terre pour poursuivre son voyage - @RemyDecourt, Suzanne LAPAUZE @futurasciences \n\nhttps://t.co/I4eaQEYJfj",
+      "full_text": "En 2024, la @NASA lance une sonde vers un océan extraterrestre : deux ans plus tard, elle revient vers la Terre pour poursuivre son voyage - @RemyDecourt, Suzanne LAPAUZE @futurasciences \n\nhttps://t.co/I4eaQEYJfj",
+      "created_at": "Tue Dec 01 23:05:44 +0000 2026",
+      "lang": "fr",
+      "user_id": "394543843",
+      "username": "JeromeOLLIER",
+      "user_name": "Jerome OLLIER https://jeromeollier.bsky.social/",
+      "user_profile_image_url": "https://pbs.twimg.com/profile_images/2626811398/m6j42z6q2rx257jwai5f_normal.jpeg",
+      "user_description": "Rédacteur multimédia/Multimedia Writer. #océans, #environnement, #musique, #espace, #nouvellestechnologies, #histoire et #archéologie...",
+      "user_location": "Boulogne-sur-Mer ",
+      "user_url": "https://t.co/a47TK5CO3M",
+      "user_followers_count": 1006,
+      "user_following_count": 1584,
+      "user_tweet_count": 219110,
+      "user_verified": false,
+      "user_is_blue_verified": false,
+      "user_created_at": "Thu Oct 20 07:33:16 +0000 2011",
+      "favorite_count": 0,
+      "retweet_count": 0,
+      "reply_count": 0,
+      "quote_count": 0,
+      "view_count": "2",
+      "bookmark_count": 0,
+      "favorited": false,
+      "retweeted": false,
+      "bookmarked": false,
+      "possibly_sensitive": false,
+      "is_quote_status": false,
+      "is_retweet": false,
+      "conversation_id": "2127901994157285626",
+      "in_reply_to_status_id": null,
+      "in_reply_to_user_id": null,
+      "in_reply_to_screen_name": null,
+      "display_text_range": [
+        0,
+        212
       ],
       "media": [],
       "urls": [
         {
-          "url": "https://t.co/udmjSldeG3",
-          "expanded_url": "https://www.nasa.gov/image-article/hubble-spots-sea-of-stars/",
-          "display_url": "nasa.gov/image-article/…",
+          "url": "https://t.co/I4eaQEYJfj",
+          "expanded_url": "https://www.futura-sciences.com/sciences/actualites/exploration-robotique-2024-nasa-lance-sonde-vers-ocean-extraterrestre-deux-ans-plus-tard-elle-revient-vers-terre-poursuivre-son-voyage-139778/",
+          "display_url": "futura-sciences.com/sciences/actua…",
           "unwound_url": null
         }
       ],
@@ -704,303 +914,27 @@
           "username": "NASA",
           "name": "NASA",
           "indices": [
-            46,
-            51
-          ]
-        }
-      ],
-      "poll": null,
-      "place": null,
-      "quoted_status_id": null,
-      "retweeted_status_id": null,
-      "edit_tweet_ids": [
-        "2127841037406372337"
-      ],
-      "editable_until_msecs": "1796155411000",
-      "edits_remaining": "5",
-      "is_edit_eligible": true,
-      "has_card": true,
-      "thumbnail_url": null,
-      "thumbnail_title": "Hubble Spots Sea of Stars - NASA",
-      "has_community_notes": null,
-      "source": null
-    },
-    {
-      "id": "2127840372152012850",
-      "text": "@armstrongspace @NASA 👍",
-      "full_text": "@armstrongspace @NASA 👍",
-      "created_at": "Tue Dec 01 19:00:52 +0000 2026",
-      "lang": "qme",
-      "user_id": "1724760965043163136",
-      "username": "Lasse1831560",
-      "user_name": "Lasse",
-      "user_profile_image_url": "https://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png",
-      "user_description": "",
-      "user_location": "",
-      "user_url": "",
-      "user_followers_count": 516,
-      "user_following_count": 316,
-      "user_tweet_count": 25799,
-      "user_verified": false,
-      "user_is_blue_verified": false,
-      "user_created_at": "Wed Nov 15 12:08:36 +0000 2023",
-      "favorite_count": 0,
-      "retweet_count": 0,
-      "reply_count": 0,
-      "quote_count": 0,
-      "view_count": "2",
-      "bookmark_count": 0,
-      "favorited": false,
-      "retweeted": false,
-      "bookmarked": false,
-      "possibly_sensitive": null,
-      "is_quote_status": false,
-      "is_retweet": false,
-      "conversation_id": "2127476008978895026",
-      "in_reply_to_status_id": "2127476008978895026",
-      "in_reply_to_user_id": "826324622",
-      "in_reply_to_screen_name": "armstrongspace",
-      "display_text_range": [
-        22,
-        23
-      ],
-      "media": [],
-      "urls": [],
-      "hashtags": [],
-      "user_mentions": [
-        {
-          "id": "826324622",
-          "username": "armstrongspace",
-          "name": "Armstrong Air & Space Museum",
-          "indices": [
-            0,
-            15
-          ]
-        },
-        {
-          "id": "11348282",
-          "username": "NASA",
-          "name": "NASA",
-          "indices": [
-            16,
-            21
-          ]
-        }
-      ],
-      "poll": null,
-      "place": null,
-      "quoted_status_id": null,
-      "retweeted_status_id": null,
-      "edit_tweet_ids": [
-        "2127840372152012850"
-      ],
-      "editable_until_msecs": "1796155252000",
-      "edits_remaining": "5",
-      "is_edit_eligible": false,
-      "has_card": false,
-      "thumbnail_url": null,
-      "thumbnail_title": null,
-      "has_community_notes": null,
-      "source": null
-    },
-    {
-      "id": "2127840154077266399",
-      "text": "#ISS #timelapse #fromspace\nFrom Ürümqi to Port Hedland by Night 🌏🛰️🎣⚡🔥 (Sep 17)\n\nCamera 📸 setup by @NASA astronaut @Astro_Jessica 🇺🇸\nRaw photos courtesy of the ESRS @NASAEarth @NASAJohnson\nID ISS075-E-119791&gt;120491, 131208&gt;134108\nEdit by Riccardo Rossi (ISAA)\nMusic: \"Number https://t.co/aG6SlnvvT1",
-      "full_text": "#ISS #timelapse #fromspace\nFrom Ürümqi to Port Hedland by Night 🌏🛰️🎣⚡🔥 (Sep 17)\n\nCamera 📸 setup by @NASA astronaut @Astro_Jessica 🇺🇸\nRaw photos courtesy of the ESRS @NASAEarth @NASAJohnson\nID ISS075-E-119791>120491, 131208>134108\nEdit by Riccardo Rossi (ISAA)\nMusic: \"Number 6\" generated with ElevenLabs\n\nYou'll find the full 5-minute 4K60fps video on the @AstronautiCAST YouTube channel.\nEnjoy!\n\n#Expedition75 #EarthFromSpace",
-      "created_at": "Tue Dec 01 19:00:00 +0000 2026",
-      "lang": "en",
-      "user_id": "16948186",
-      "username": "RikyUnreal",
-      "user_name": "Riccardo Rossi - IU4APB - @AstronautiCAST co-host",
-      "user_profile_image_url": "https://pbs.twimg.com/profile_images/1261250837122363393/zIGkZR97_normal.jpg",
-      "user_description": "🇮🇹 | 🚀 Space & Astronautics Enthusiast 🛰 | ⏳ Timelapser ⌛ | 📷 Dabbler Nikonist Photographer 📸 | 📻 HAM Callsign IU4APB 📡 |  🚵 Mountain Biker 🏔️",
-      "user_location": "Soliera - ITALY - JN54LR",
-      "user_url": "https://t.co/sTmZhGHitV",
-      "user_followers_count": 4231,
-      "user_following_count": 64,
-      "user_tweet_count": 22561,
-      "user_verified": false,
-      "user_is_blue_verified": true,
-      "user_created_at": "Fri Oct 24 12:22:39 +0000 2008",
-      "favorite_count": 2,
-      "retweet_count": 2,
-      "reply_count": 0,
-      "quote_count": 0,
-      "view_count": "46",
-      "bookmark_count": 0,
-      "favorited": false,
-      "retweeted": false,
-      "bookmarked": false,
-      "possibly_sensitive": false,
-      "is_quote_status": false,
-      "is_retweet": false,
-      "conversation_id": "2127840154077266399",
-      "in_reply_to_status_id": null,
-      "in_reply_to_user_id": null,
-      "in_reply_to_screen_name": null,
-      "display_text_range": [
-        0,
-        280
-      ],
-      "media": [
-        {
-          "media_key": "2127790784648765441",
-          "type": "video",
-          "url": "https://pbs.twimg.com/amplify_video_thumb/2127790784648765441/img/_b0D1Qp3k-fZn6Sg.jpg",
-          "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2127790784648765441/img/_b0D1Qp3k-fZn6Sg.jpg",
-          "width": 1920,
-          "height": 1080,
-          "duration_ms": 140000,
-          "view_count": null,
-          "alt_text": null
-        }
-      ],
-      "urls": [],
-      "hashtags": [
-        {
-          "text": "ISS",
-          "indices": null
-        },
-        {
-          "text": "timelapse",
-          "indices": null
-        },
-        {
-          "text": "fromspace",
-          "indices": null
-        },
-        {
-          "text": "Expedition75",
-          "indices": null
-        },
-        {
-          "text": "EarthFromSpace",
-          "indices": null
-        }
-      ],
-      "user_mentions": [
-        {
-          "id": "11348282",
-          "username": "NASA",
-          "name": "NASA",
-          "indices": [
-            99,
-            104
-          ]
-        },
-        {
-          "id": "1524976560",
-          "username": "Astro_Jessica",
-          "name": "Jessica Meir",
-          "indices": [
-            115,
-            129
-          ]
-        },
-        {
-          "id": "24919888",
-          "username": "NASAEarth",
-          "name": "NASA Earth",
-          "indices": [
-            165,
-            175
-          ]
-        },
-        {
-          "id": "50115087",
-          "username": "NASAJohnson",
-          "name": "NASA's Johnson Space Center",
-          "indices": [
-            176,
-            188
-          ]
-        },
-        {
-          "id": "4776258323",
-          "username": "AstronautiCAST",
-          "name": "AstronautiCAST",
-          "indices": [
-            356,
-            371
-          ]
-        }
-      ],
-      "poll": null,
-      "place": null,
-      "quoted_status_id": null,
-      "retweeted_status_id": null,
-      "edit_tweet_ids": [
-        "2127840154077266399"
-      ],
-      "editable_until_msecs": "1796155200000",
-      "edits_remaining": "5",
-      "is_edit_eligible": true,
-      "has_card": false,
-      "thumbnail_url": null,
-      "thumbnail_title": null,
-      "has_community_notes": null,
-      "source": null
-    },
-    {
-      "id": "2127840057646076366",
-      "text": "@simona1hpc @NASA We live in League City, near NASA. There are summer camps for kids here and great Airbnb’s. If he wants to be an astronaut he needs to learn to fly planes FAST!!!",
-      "full_text": "@simona1hpc @NASA We live in League City, near NASA. There are summer camps for kids here and great Airbnb’s. If he wants to be an astronaut he needs to learn to fly planes FAST!!!",
-      "created_at": "Tue Dec 01 18:59:37 +0000 2026",
-      "lang": "en",
-      "user_id": "1858961703729590275",
-      "username": "ElizabethL84720",
-      "user_name": "Elizabeth Littlejohn",
-      "user_profile_image_url": "https://pbs.twimg.com/profile_images/1905795242684493824/44toNfu6_normal.jpg",
-      "user_description": "Republican",
-      "user_location": "Houston, TX",
-      "user_url": "",
-      "user_followers_count": 165,
-      "user_following_count": 22,
-      "user_tweet_count": 1093,
-      "user_verified": false,
-      "user_is_blue_verified": false,
-      "user_created_at": "Tue Nov 19 19:53:19 +0000 2024",
-      "favorite_count": 0,
-      "retweet_count": 0,
-      "reply_count": 0,
-      "quote_count": 0,
-      "view_count": "2",
-      "bookmark_count": 0,
-      "favorited": false,
-      "retweeted": false,
-      "bookmarked": false,
-      "possibly_sensitive": null,
-      "is_quote_status": false,
-      "is_retweet": false,
-      "conversation_id": "2127746005068300539",
-      "in_reply_to_status_id": "2127746005068300539",
-      "in_reply_to_user_id": "2080763677553164288",
-      "in_reply_to_screen_name": "simona1hpc",
-      "display_text_range": [
-        18,
-        180
-      ],
-      "media": [],
-      "urls": [],
-      "hashtags": [],
-      "user_mentions": [
-        {
-          "id": "2080763677553164288",
-          "username": "simona1hpc",
-          "name": "simona hapciuc",
-          "indices": [
-            0,
-            11
-          ]
-        },
-        {
-          "id": "11348282",
-          "username": "NASA",
-          "name": "NASA",
-          "indices": [
             12,
             17
           ]
+        },
+        {
+          "id": "1382766013511516164",
+          "username": "RemyDecourt",
+          "name": "Remy Decourt",
+          "indices": [
+            141,
+            153
+          ]
+        },
+        {
+          "id": "29965737",
+          "username": "futurasciences",
+          "name": "Futura",
+          "indices": [
+            171,
+            186
+          ]
         }
       ],
       "poll": null,
@@ -1008,17 +942,17 @@
       "quoted_status_id": null,
       "retweeted_status_id": null,
       "edit_tweet_ids": [
-        "2127840057646076366"
+        "2127901994157285626"
       ],
-      "editable_until_msecs": "1796155177000",
+      "editable_until_msecs": "1796169944000",
       "edits_remaining": "5",
-      "is_edit_eligible": false,
-      "has_card": false,
-      "thumbnail_url": null,
-      "thumbnail_title": null,
+      "is_edit_eligible": true,
+      "has_card": true,
+      "thumbnail_url": "https://pbs.twimg.com/card_img/2127901826997444608/RKikdyrC?format=jpg&name=orig",
+      "thumbnail_title": "En 2024, la Nasa lance une sonde vers un océan extraterrestre : deu...",
       "has_community_notes": null,
       "source": null
     }
   ],
-  "next_cursor": "DAADDAABCgABHYefRJmXcNcKAAIdh5tCNtdRzgAIAAIAAAACCAADAAAAAAgABAAAAAAKAAUdh59SkAAnEAoABh2Hn1KP_9jwCwAHAAAAiEVtUEM2d0FBQWZRL2dHSk4wdkdwL0FBQUFBb2RoNXVMY05zUU1oMkhuQ1pWR3dIeEhZZWZSSm1YY05jZGg1emtZRmN4TlIySG0wSTIxMUhPSFllYldLcVdnZDhkaDV6QWpOYXdoeDJIbkRRNzE4QW1IWWVkTGFQYmNmd2RoNXl4SHBwQi9nPT0AAA|idhash:013f944a0e72fb90"
+  "next_cursor": "DAADDAABCgABHYfc43nbgUkKAAIdh9OW7pcg-gAIAAIAAAACCAADAAAAAAgABAAAAAAKAAUdh-KBt0AnEAoABh2H4oG3P9jwCwAHAAAAiEVtUEM2d0FBQWZRL2dHSk4wdkdwL0FBQUFBb2RoOWhqSk5hUnBoMkgzMk5ER3JGL0hZZmZLcFViRUhZZGg5OTVlSmFSY1IySDIwWXVsN0FpSFlmaWNaQ1hNQlFkaDl4bDc5ZGh2aDJIMDVidWx5RDZIWWZjNDNuYmdVa2RoK0dFd1JzQXhBPT0AAA|idhash:f0a35476851b1734"
 }

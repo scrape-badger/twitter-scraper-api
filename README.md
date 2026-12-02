@@ -200,7 +200,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/advanced-search.mjs) · [cURL](examples/curl/advanced-search.sh) · [Output sample](output-samples/advanced-search.json) (31 KB)
+[Node.js](examples/nodejs/advanced-search.mjs) · [cURL](examples/curl/advanced-search.sh) · [Output sample](output-samples/advanced-search.json) (30 KB)
 
 ### Get a tweet
 
@@ -391,7 +391,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/user-tweets.mjs) · [cURL](examples/curl/user-tweets.sh) · [Output sample](output-samples/user-tweets.json) (58 KB)
+[Node.js](examples/nodejs/user-tweets.mjs) · [cURL](examples/curl/user-tweets.sh) · [Output sample](output-samples/user-tweets.json) (57 KB)
 
 ### Get several profiles at once
 
@@ -523,7 +523,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/trends.mjs) · [cURL](examples/curl/trends.sh) · [Output sample](output-samples/trends.json) (8 KB)
+[Node.js](examples/nodejs/trends.mjs) · [cURL](examples/curl/trends.sh) · [Output sample](output-samples/trends.json) (7 KB)
 
 ### Search communities
 
@@ -566,10 +566,10 @@ A real response from `GET /v1/twitter/tweets/advanced_search`, trimmed to the fi
 {
   "data": [
     {
-      "id": "2127782287756386468",
-      "text": "Celebrate a year of discovery, innovation, and exploration with our 2027 NASA Science Calendar!\n\nFeaturing imagery and stories from NASA missions, the calendar shows how our work leads to new discoveries that benefit all…",
-      "full_text": "Celebrate a year of discovery, innovation, and exploration with our 2027 NASA Science Calendar!\n\nFeaturing imagery and stories from NASA missions, the calendar shows how our work leads to new discoveries that benefit all…",
-      "created_at": "Tue Dec 01 15:10:04 +0000 2026",
+      "id": "2127855687975747659",
+      "text": "As December arrives, 2026 comes to a close. Here’s what’s up in the sky as we wrap up the year:\n- Our planet gives Europa Clipper a boost\n- The Geminids decorate the night\n- The winter solstice occurs on Dec. 21\n\nhttps:/…",
+      "full_text": "As December arrives, 2026 comes to a close. Here’s what’s up in the sky as we wrap up the year:\n- Our planet gives Europa Clipper a boost\n- The Geminids decorate the night\n- The winter solstice occurs on Dec. 21\n\nhttps:/…",
+      "created_at": "Tue Dec 01 20:01:44 +0000 2026",
       "lang": "en",
       "user_id": "11348282",
       "username": "NASA",
@@ -578,25 +578,25 @@ A real response from `GET /v1/twitter/tweets/advanced_search`, trimmed to the fi
       "user_description": "Making the seemingly impossible, possible. ✨",
       "user_location": "Pale Blue Dot",
       "user_url": "https://t.co/9NkQJKAnuU",
-      "user_followers_count": 92032181,
+      "user_followers_count": 92027864,
       "user_following_count": 115,
-      "user_tweet_count": 74603,
+      "user_tweet_count": 74604,
       "user_verified": false,
       "user_is_blue_verified": true,
       "user_created_at": "Wed Dec 19 20:20:32 +0000 2007",
-      "favorite_count": 747,
-      "retweet_count": 122,
+      "favorite_count": 783,
+      "retweet_count": 135,
       "reply_count": 52,
-      "quote_count": 8,
-      "view_count": "241983",
-      "bookmark_count": 66,
+      "quote_count": 10,
+      "view_count": "255501",
+      "bookmark_count": 46,
       "favorited": false,
       "retweeted": false,
       "bookmarked": false,
       "possibly_sensitive": false,
       "is_quote_status": false,
       "is_retweet": false,
-      "conversation_id": "2127782287756386468",
+      "conversation_id": "2127855687975747659",
       "in_reply_to_status_id": null,
       "in_reply_to_user_id": null,
       "in_reply_to_screen_name": null,
@@ -605,22 +605,22 @@ A real response from `GET /v1/twitter/tweets/advanced_search`, trimmed to the fi
       ],
       "media": [
         {
-          "media_key": "2127782280340918272",
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYdmteMXUAAHVvq.jpg",
-          "preview_image_url": null,
-          "width": 2500,
-          "height": 1875,
-          "duration_ms": null,
+          "media_key": "2127855498821042176",
+          "type": "video",
+          "url": "https://pbs.twimg.com/media/HYepeBHWsAAgYHz.jpg",
+          "preview_image_url": "https://pbs.twimg.com/media/HYepeBHWsAAgYHz.jpg",
+          "width": 1920,
+          "height": 1080,
+          "duration_ms": 182665,
           "view_count": null,
-          "alt_text": "A stylized graphic depicting a monochrome space background with a golden ribbon-like spiral in the foreground. Golden planets, stars, and spacecraft are interspersed throughout the spiral, and it ends centered on Voyager…"
+          "alt_text": null
         }
       ],
       "urls": [
         {
-          "url": "https://t.co/UV8H6SpDCf",
-          "expanded_url": "https://go.nasa.gov/4jqb3QS",
-          "display_url": "go.nasa.gov/4jqb3QS",
+          "url": "https://t.co/ZFRaXBwHKI",
+          "expanded_url": "https://go.nasa.gov/4zZsY7k",
+          "display_url": "go.nasa.gov/4zZsY7k",
           "unwound_url": null
         }
   …
